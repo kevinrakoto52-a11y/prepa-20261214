@@ -50,7 +50,7 @@
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Kevin | Fait| |
 | [x] | Connexion à la base configurée et testée |Tokiniaina |Fait| |
 | [x] | Répartition des tâches entre les deux membres du binôme |Kevin |Fait| |
-| [x] | Lecture complète du sujet et liste des questions au besoin |Kevin |Fait| |
+| [x] | Lecture complète du sujet et liste des questions au besoin |Tokiniaina|Fait| |
 
 ## 1. Conception de la base de données
 

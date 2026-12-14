@@ -1,12 +1,16 @@
 <?php
-/*
- *  app/config/config.php  =  LES RÉGLAGES
- *  QUI m'appelle ?  public/index.php  ($config = require ...)
- *  Je retourne un tableau avec :
- *    - db_dsn     : où se trouve le fichier SQLite   (utilisé pour créer PDO)
- *    - views_path : où se trouvent les vues          (utilisé par Flight::render)
- */
+// Réglages de l'application (à adapter à votre poste).
+$db = [
+    'host'     => '127.0.0.1',
+    'port'     => 3306,
+    'name'     => 'livraison_moto',
+    'user'     => 'root',
+    'password' => '',          // XAMPP : vide par défaut
+];
+
 return [
-    'db_dsn'     => 'sqlite:' . __DIR__ . '/../../database/app.sqlite',
-    'views_path' => __DIR__ . '/../views',
+    'db_dsn'      => "mysql:host={$db['host']};port={$db['port']};dbname={$db['name']};charset=utf8mb4",
+    'db_user'     => $db['user'],
+    'db_password' => $db['password'],
+    'views_path'  => __DIR__ . '/../views',
 ];

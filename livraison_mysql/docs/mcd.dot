@@ -1,0 +1,20 @@
+graph M {
+graph [rankdir=LR, nodesep=0.45, ranksep=0.6, dpi=130];
+node [fontname="DejaVu Sans", fontsize=11]; edge [fontname="DejaVu Sans", fontsize=11];
+LIVREUR [shape=plain,label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BGCOLOR="#dce8f5"><B>LIVREUR</B></TD></TR><TR><TD><TABLE BORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT"><U>id_livreur</U></TD></TR><TR><TD ALIGN="LEFT">nom_livreur</TD></TR></TABLE></TD></TR></TABLE>>];
+MOTO [shape=plain,label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BGCOLOR="#dce8f5"><B>MOTO</B></TD></TR><TR><TD><TABLE BORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT"><U>id_moto</U></TD></TR><TR><TD ALIGN="LEFT">nom</TD></TR><TR><TD ALIGN="LEFT">immatriculation</TD></TR></TABLE></TD></TR></TABLE>>];
+DEPOT [shape=plain,label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BGCOLOR="#dce8f5"><B>DEPOT</B></TD></TR><TR><TD><TABLE BORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT"><U>id_depot</U></TD></TR><TR><TD ALIGN="LEFT">nom</TD></TR></TABLE></TD></TR></TABLE>>];
+ZONE [shape=plain,label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BGCOLOR="#dce8f5"><B>ZONE</B></TD></TR><TR><TD><TABLE BORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT"><U>id_zone</U></TD></TR><TR><TD ALIGN="LEFT">nom</TD></TR></TABLE></TD></TR></TABLE>>];
+TRAJET [shape=plain,label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BGCOLOR="#dce8f5"><B>TRAJET</B></TD></TR><TR><TD><TABLE BORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT"><U>id_trajet</U></TD></TR><TR><TD ALIGN="LEFT">distance_km</TD></TR></TABLE></TD></TR></TABLE>>];
+TOURNEE [shape=plain,label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BGCOLOR="#dce8f5"><B>TOURNEE</B></TD></TR><TR><TD><TABLE BORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT"><U>id_tournee</U></TD></TR><TR><TD ALIGN="LEFT">date_debut</TD></TR><TR><TD ALIGN="LEFT">date_fin</TD></TR><TR><TD ALIGN="LEFT">kilometres</TD></TR><TR><TD ALIGN="LEFT">recette</TD></TR><TR><TD ALIGN="LEFT">carburant</TD></TR></TABLE></TD></TR></TABLE>>];
+PANNE [shape=plain,label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BGCOLOR="#dce8f5"><B>PANNE</B></TD></TR><TR><TD><TABLE BORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT"><U>id_panne</U></TD></TR><TR><TD ALIGN="LEFT">date_debut</TD></TR><TR><TD ALIGN="LEFT">date_fin</TD></TR><TR><TD ALIGN="LEFT">motif</TD></TR></TABLE></TD></TR></TABLE>>];
+VERSEMENT_MINIMUM [shape=plain,label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BGCOLOR="#dce8f5"><B>VERSEMENT_MINIMUM</B></TD></TR><TR><TD><TABLE BORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT"><U>id_versement_minimum</U></TD></TR><TR><TD ALIGN="LEFT">date_effet</TD></TR><TR><TD ALIGN="LEFT">montant</TD></TR></TABLE></TD></TR></TABLE>>];
+PARAMETRE_SALAIRE [shape=plain,label=<<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="4"><TR><TD BGCOLOR="#dce8f5"><B>PARAMETRE_SALAIRE</B></TD></TR><TR><TD><TABLE BORDER="0" CELLSPACING="0"><TR><TD ALIGN="LEFT"><U>id_parametre</U></TD></TR><TR><TD ALIGN="LEFT">date_effet</TD></TR><TR><TD ALIGN="LEFT">taux_atteint</TD></TR><TR><TD ALIGN="LEFT">taux_inferieur</TD></TR></TABLE></TD></TR></TABLE>>];
+effectuer [shape=ellipse]; LIVREUR -- effectuer [label="0,n"]; effectuer -- TOURNEE [label="1,1"];
+utiliser [shape=ellipse]; MOTO -- utiliser [label="0,n"]; utiliser -- TOURNEE [label="1,1"];
+suivre [shape=ellipse]; TRAJET -- suivre [label="0,n"]; suivre -- TOURNEE [label="1,1"];
+partir_de [shape=ellipse]; DEPOT -- partir_de [label="0,n"]; partir_de -- TRAJET [label="1,1"];
+desservir [shape=ellipse]; ZONE -- desservir [label="0,n"]; desservir -- TRAJET [label="1,1"];
+subir [shape=ellipse]; MOTO -- subir [label="0,n"]; subir -- PANNE [label="1,1"];
+exiger [shape=ellipse]; MOTO -- exiger [label="0,n"]; exiger -- VERSEMENT_MINIMUM [label="1,1"];
+}

@@ -17,13 +17,13 @@
 |---|---|
 | Étudiant 1 : nom, prénom |RAKOTOMALALA Henitsoa Kevin |
 | Étudiant 1 : numéro étudiant |4982|
-| Étudiant 1 : user Git | |
+| Étudiant 1 : user Git |KevinHH|
 | Étudiant 2 : nom, prénom |RAMANANTSOA Tokiniaina Eric Samoelina|
 | Étudiant 2 : numéro étudiant |4956 |
-| Étudiant 2 : user Git | |
+| Étudiant 2 : user Git |Tokinianasam |
 | SGBD choisi (MySQL ou PostgreSQL) |MySql |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Lien du dépôt Git |https://github.com/kevinrakoto52-a11y/prepa-20261214 |
+| Date de dernière mise à jour |14-12-2026 |
 
 ## Avancement global
 

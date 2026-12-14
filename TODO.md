@@ -56,14 +56,14 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Tokiniaina | Bloqué  |A rediger ou juste implementé dans le proojet |
+| [x] | Modèle conceptuel de données (MCD) dessiné | Tokiniaina| Fait | Schema donné en mvd.png|
+| [x] | Modèle logique de données (MLD) rédigé |Tokiniaina| Fait | rédigé dans mld.md|
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Tokiniaina | Fait | Aucun |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Tokiniain Table trajet, avec UNIQUE (id_depot, id_zone)|
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |Tokiniaina | Fait|
+| [x] | Table des pannes de moto (date de début, date de fin) | Tokiniaina| Fait|
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |Tokiniaina | Fait
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
